@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { Send, Plus, X } from 'lucide-react';
 
-const WHATSAPP_CONTACT_PHONE = "5511999999999"; // TODO: Substitua pelo número da sua startup
+const WHATSAPP_CONTACT_PHONE = "5511978548618";
 
 export default function StorageCalculator() {
   const [email, setEmail] = useState('');
@@ -40,7 +40,7 @@ ${filledServices.length > 0
   ? filledServices.map((s, i) => `${i + 1}. ${s}`).join('\n')
   : 'Nenhum serviço específico listado.'}`;
 
-    const whatsappUrl = `https://api.whatsapp.com/send?phone=${WHATSAPP_CONTACT_PHONE}&text=${encodeURIComponent(formattedText)}`;
+    const whatsappUrl = `https://wa.me/${WHATSAPP_CONTACT_PHONE}?text=${encodeURIComponent(formattedText)}`;
     window.open(whatsappUrl, '_blank');
   };
 
