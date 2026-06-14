@@ -40,17 +40,12 @@ export default function Footer() {
       <div className="container footer-grid">
         <div className="footer-info">
           <a href="#" className="footer-logo">
-            <img src={logo} alt="iDisk Solutions Logo" className="logo-img" />
-            <span>iDisk Solutions</span>
+            <img src={logo} alt="iDisk Innovation Logo" className="logo-img" />
+            <span>iDisk Innovation</span>
           </a>
           <p>
             Criando automações inteligentes, robôs RPA integrados e agentes de inteligência artificial generativa para potencializar os resultados operacionais do seu negócio.
           </p>
-          <div className="footer-socials">
-            <a href="https://github.com" className="social-icon" aria-label="GitHub"><GithubIcon size={18} /></a>
-            <a href="https://twitter.com" className="social-icon" aria-label="Twitter"><TwitterIcon size={18} /></a>
-            <a href="https://linkedin.com" className="social-icon" aria-label="LinkedIn"><LinkedinIcon size={18} /></a>
-          </div>
         </div>
 
         <div className="footer-column">
@@ -80,10 +75,10 @@ export default function Footer() {
           </p>
           <form className="newsletter-form" onSubmit={handleSubmit}>
             <div className="newsletter-input-container">
-              <input 
-                type="email" 
-                placeholder="Seu endereço de email" 
-                className="newsletter-input" 
+              <input
+                type="email"
+                placeholder="Seu endereço de email"
+                className="newsletter-input"
                 value={email}
                 onChange={(e) => setEmail(e.target.value)}
                 required
@@ -102,7 +97,7 @@ export default function Footer() {
       </div>
 
       <div className="container footer-bottom">
-        <p>© 2026 iDisk Solutions. Todos os direitos reservados.</p>
+        <p>© 2026 iDisk Innovation. Todos os direitos reservados.</p>
         <div className="footer-bottom-links">
           <a href="#pricing">Privacidade</a>
           <a href="#pricing">Termos de Uso</a>
